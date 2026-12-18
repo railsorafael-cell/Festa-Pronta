@@ -1,0 +1,417 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Festa Pronta</title>
+<meta name="description" content="Convites e personalizados de festa em Pará de Minas e região. Toque em Pedir e faça sua encomenda.">
+<link rel="icon" type="image/png" sizes="32x32" href="festa-icone-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="festa-icone-16.png">
+<link rel="shortcut icon" type="image/png" href="festa-icone-192.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Festa Pronta">
+<meta property="og:title" content="Festa Pronta">
+<meta property="og:description" content="Convites e personalizados de festa. Toque em Pedir e faça sua encomenda.">
+<meta property="og:url" content="https://railsorafael-cell.github.io/Festa-Pronta/">
+<meta property="og:image" content="https://railsorafael-cell.github.io/Festa-Pronta/festa-logo.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Festa Pronta">
+<meta name="twitter:image" content="https://railsorafael-cell.github.io/Festa-Pronta/festa-logo.jpg">
+<link rel="manifest" href="festa.webmanifest"><meta name="theme-color" content="#581ca0">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Festa Pronta">
+<link rel="apple-touch-icon" href="festa-icone-180.png">
+<link rel="icon" type="image/png" sizes="192x192" href="festa-icone-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="festa-icone-512.png">
+<style>*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#581ca0;color:#32124d}
+header{background:linear-gradient(#581ca0,#d63c8c);color:#fff;text-align:center;padding:10px 12px 20px;border-bottom:6px solid #ffd640}
+header img.logo{width:min(330px,84vw);height:auto;display:block;margin:0 auto;border-radius:20px}
+header h1{margin:8px 0 0;font-size:38px}header h1 span{color:#ffd640}header p{font-size:19px;margin:6px 0 0}
+main{max-width:680px;margin:0 auto;padding:16px;background:#fff4fb;min-height:70vh}
+h2{color:#7b1e7a;font-size:27px}.grade{display:grid;grid-template-columns:1fr;gap:18px}
+.card{background:#8e2bb5;border-radius:18px;padding:14px;text-align:center;color:#fff}.card img.arte{width:100%;height:auto;display:block;border-radius:14px;background:#fff}
+.card h3{margin:14px 0 4px;font-size:26px;line-height:1.2}.preco{color:#ffe600;font-size:34px;font-weight:900;text-shadow:0 1px 2px #0008}
+.extra{font-size:16px;margin-top:3px}
+button{background:#581ca0;color:#fff;border:0;border-radius:12px;padding:14px 18px;font-size:20px;font-weight:700;width:100%;cursor:pointer;margin-top:10px}
+button.verde{background:#1faa4d}button.amarelo{background:#ffd640;color:#32124d}
+button.outros{background:#d63c8c;color:#fff;border:4px solid #ffd640;border-radius:16px;padding:20px 18px;font-size:27px;font-weight:900;box-shadow:0 3px 8px #0005}
+button.outros:active{background:#b82b74}.oculto{display:none}
+a.baixar{display:block;background:#1faa4d;color:#fff;text-align:center;text-decoration:none;border-radius:12px;padding:18px;font-size:24px;font-weight:900;margin-top:10px}
+label{font-size:19px;font-weight:700;color:#7b1e7a;display:block;margin:14px 0 6px}
+input,select,textarea{width:100%;padding:15px;font-size:20px;border:2px solid #8e2bb5;border-radius:12px;font-family:Arial,sans-serif}
+.aviso{background:#fff3cd;border:2px solid #ffd640;border-radius:12px;padding:14px;font-size:18px;margin:16px 0}
+.ok{background:#d9f7df;border:2px solid #1faa4d;border-radius:12px;padding:16px;font-size:20px;display:none}
+footer{color:#fff;text-align:center;padding:18px;font-size:17px}
+.resumo{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+.resumo div{background:#fff;border:2px solid #8e2bb5;border-radius:14px;padding:12px;text-align:center;font-size:17px}
+.resumo b{display:block;font-size:26px;color:#7b1e7a}
+.pedido{background:#fff;border-radius:16px;padding:16px;margin:14px 0;border-left:10px solid #ffd640;font-size:19px;overflow-wrap:anywhere}
+.pedido.novo{border-left-color:#1faa4d;background:#eaffef}
+.estado{display:inline-block;background:#fff3cd;border-radius:20px;padding:5px 12px;font-weight:700}
+.botoes button{margin-top:8px}button.apagar{background:#b00020}
+.pix{background:#eaffef;border:3px solid #1faa4d;border-radius:16px;padding:16px;margin:16px 0;text-align:center}
+.pix h2{color:#137333;margin:4px 0}.pix .valor{font-size:34px;font-weight:900;color:#137333}
+.pix canvas{width:min(300px,80vw);height:auto;background:#fff;border-radius:12px;padding:6px}
+.pix p{font-size:18px}.pix label{text-align:left}.pix textarea{font-size:15px;word-break:break-all}
+.pix .ja-paguei{display:flex;gap:12px;align-items:center;justify-content:center;font-size:20px;font-weight:700;color:#137333;margin:14px 0}
+.pix .ja-paguei input{width:30px;height:30px;flex:none}
+#pixCopiado{font-size:18px;font-weight:700;color:#137333;min-height:24px}</style></head><body>
+<header><img class="logo" src="festa-logo.jpg" alt="Festa Pronta"><h1>Festa <span>Pronta</span></h1><p>Convites e personalizados - Pará de Minas e região</p></header>
+<main><a class="baixar" href="festa-cliente.apk" download>📲 Baixar aplicativo da Festa Pronta</a>
+<button class="outros" id="btnOutrosTopo" aria-expanded="false" aria-controls="outrosItens" onclick="alternarOutros('topo')">Outros itens</button>
+<div class="aviso"><b>Para instalar:</b> toque no botão verde aqui em cima, espere baixar e toque no arquivo baixado. Se o celular perguntar, toque em <b>Instalar</b> e permita instalar deste lugar. Pronto: a Festa Pronta fica no seu celular.</div>
+<button class="amarelo" id="btnInstalar" style="font-size:21px;padding:16px">Ou instalar pelo Chrome</button>
+<div class="aviso" id="comoInstalar" style="display:none"><b>Se você abriu dentro do Instagram, esse jeito não instala.</b> Use o botão verde <b>Baixar aplicativo da Festa Pronta</b> aqui em cima, ou abra esta página no <b>Chrome</b>: copie o link, cole no Chrome, toque nos <b>três pontinhos</b> e depois em <b>Instalar aplicativo</b> ou <b>Adicionar à tela inicial</b>.</div>
+<h2>Convites digitais</h2><p style="font-size:19px">Escolha o produto e toque em <b>Pedir</b>.</p>
+<div class="grade"><div class="card"><img class="arte" src="festa-arte-convite-aniversario-digital.jpg" alt="Convite de aniversário digital" loading="lazy" width="760" height="760"><h3>Convite de aniversário digital</h3><div class="preco">R$ 25,00</div><button onclick="escolher('Convite de aniversário digital',25,1)">Pedir</button></div><div class="card"><img class="arte" src="festa-arte-convite-casamento-digital.jpg" alt="Convite de casamento digital" loading="lazy" width="760" height="760"><h3>Convite de casamento digital</h3><div class="preco">R$ 35,00</div><button onclick="escolher('Convite de casamento digital',35,1)">Pedir</button></div><div class="card"><img class="arte" src="festa-arte-convite-cha-revelacao.jpg" alt="Convite de chá revelação digital" loading="lazy" width="760" height="760"><h3>Convite de chá revelação digital</h3><div class="preco">R$ 25,00</div><button onclick="escolher('Convite de chá revelação digital',25,1)">Pedir</button></div><div class="card"><img class="arte" src="festa-arte-convite-cha-de-bebe.jpg" alt="Convite de chá de bebê digital" loading="lazy" width="760" height="760"><h3>Convite de chá de bebê digital</h3><div class="preco">R$ 25,00</div><button onclick="escolher('Convite de chá de bebê digital',25,1)">Pedir</button></div><div class="card"><img class="arte" src="festa-arte-convite-15-anos.jpg" alt="Convite de 15 anos digital" loading="lazy" width="760" height="760"><h3>Convite de 15 anos digital</h3><div class="preco">R$ 35,00</div><button onclick="escolher('Convite de 15 anos digital',35,1)">Pedir</button></div><div class="card"><img class="arte" src="festa-arte-convite-formatura.jpg" alt="Convite de formatura digital" loading="lazy" width="760" height="760"><h3>Convite de formatura digital</h3><div class="preco">R$ 35,00</div><button onclick="escolher('Convite de formatura digital',35,1)">Pedir</button></div><div class="card"><img class="arte" src="festa-arte-video-convite-aniversario.jpg" alt="Vídeo convite de aniversário" loading="lazy" width="760" height="760"><h3>Vídeo convite de aniversário</h3><div class="preco">R$ 40,00</div><button onclick="escolher('Vídeo convite de aniversário',40,1)">Pedir</button></div><div class="card"><img class="arte" src="festa-arte-video-convite-casamento.jpg" alt="Vídeo convite de casamento" loading="lazy" width="760" height="760"><h3>Vídeo convite de casamento</h3><div class="preco">R$ 50,00</div><button onclick="escolher('Vídeo convite de casamento',50,1)">Pedir</button></div><div class="card"><img class="arte" src="festa-arte-guarde-a-data-casamento-digital.jpg" alt="Guarde a data do casamento digital" loading="lazy" width="760" height="760"><h3>Guarde a data do casamento digital</h3><div class="preco">R$ 20,00</div><button onclick="escolher('Guarde a data do casamento digital',20,1)">Pedir</button></div></div>
+<div class="aviso"><b>Não achou o que procura?</b> Toque em <b>Outros itens</b> para ver as outras coisas da Festa Pronta.</div>
+<button class="outros" id="btnOutrosBaixo" aria-expanded="false" aria-controls="outrosItens" onclick="alternarOutros('baixo')">Outros itens</button>
+<section id="outrosItens" class="oculto">
+<h2>Outros itens</h2>
+<p style="font-size:19px">Estes são para a gráfica fazer. Escolha o produto e toque em <b>Pedir</b>.</p>
+<div class="grade"><div class="card"><img class="arte" src="festa-arte-lembrancinha.jpg" alt="Lembrancinha" loading="lazy" width="760" height="760"><h3>Lembrancinha</h3><div class="preco">R$ 8,00</div><div class="extra">cada</div><button onclick="escolher('Lembrancinha',8,1)">Pedir</button></div><div class="card"><img class="arte" src="festa-arte-topo-de-bolo.jpg" alt="Topo de bolo" loading="lazy" width="760" height="760"><h3>Topo de bolo</h3><div class="preco">R$ 25,00</div><button onclick="escolher('Topo de bolo',25,1)">Pedir</button></div><div class="card"><img class="arte" src="festa-arte-caneca-foto-nome.jpg" alt="Caneca com foto e nome" loading="lazy" width="760" height="760"><h3>Caneca com foto e nome</h3><div class="preco">R$ 45,00</div><button onclick="escolher('Caneca com foto e nome',45,1)">Pedir</button></div><div class="card"><img class="arte" src="festa-arte-calendario-foto-familia.jpg" alt="Calendário com foto da família" loading="lazy" width="760" height="760"><h3>Calendário com foto da família</h3><div class="preco">R$ 35,00</div><button onclick="escolher('Calendário com foto da família',35,1)">Pedir</button></div><div class="card"><img class="arte" src="festa-arte-adesivo-personalizado.jpg" alt="Adesivo personalizado" loading="lazy" width="760" height="760"><h3>Adesivo personalizado</h3><div class="preco">R$ 10,00</div><button onclick="escolher('Adesivo personalizado',10,1)">Pedir</button></div><div class="card"><img class="arte" src="festa-arte-banner-com-foto.jpg" alt="Banner de aniversário com foto" loading="lazy" width="760" height="760"><h3>Banner de aniversário com foto</h3><div class="preco">R$ 60,00</div><button onclick="escolher('Banner de aniversário com foto',60,1)">Pedir</button></div><div class="card"><img class="arte" src="festa-arte-faixa-de-parabens.jpg" alt="Faixa de parabéns com nome" loading="lazy" width="760" height="760"><h3>Faixa de parabéns com nome</h3><div class="preco">R$ 45,00</div><button onclick="escolher('Faixa de parabéns com nome',45,1)">Pedir</button></div><div class="card"><img class="arte" src="festa-arte-camiseta-aniversariante.jpg" alt="Camiseta do aniversariante com foto" loading="lazy" width="760" height="760"><h3>Camiseta do aniversariante com foto</h3><div class="preco">R$ 65,00</div><button onclick="escolher('Camiseta do aniversariante com foto',65,1)">Pedir</button></div><div class="card"><img class="arte" src="festa-arte-chaveiro-com-foto.jpg" alt="Chaveiro com foto" loading="lazy" width="760" height="760"><h3>Chaveiro com foto</h3><div class="preco">R$ 15,00</div><button onclick="escolher('Chaveiro com foto',15,1)">Pedir</button></div><div class="card"><img class="arte" src="festa-arte-ima-geladeira-foto.jpg" alt="Imã de geladeira com foto" loading="lazy" width="760" height="760"><h3>Imã de geladeira com foto</h3><div class="preco">R$ 12,00</div><button onclick="escolher('Imã de geladeira com foto',12,1)">Pedir</button></div><div class="card"><img class="arte" src="festa-arte-azulejo-com-foto.jpg" alt="Azulejo com foto" loading="lazy" width="760" height="760"><h3>Azulejo com foto</h3><div class="preco">R$ 45,00</div><button onclick="escolher('Azulejo com foto',45,1)">Pedir</button></div><div class="card"><img class="arte" src="festa-arte-quadro-com-foto.jpg" alt="Quadro com foto" loading="lazy" width="760" height="760"><h3>Quadro com foto</h3><div class="preco">R$ 50,00</div><button onclick="escolher('Quadro com foto',50,1)">Pedir</button></div><div class="card"><img class="arte" src="festa-arte-almofada-com-foto.jpg" alt="Almofada com foto" loading="lazy" width="760" height="760"><h3>Almofada com foto</h3><div class="preco">R$ 55,00</div><button onclick="escolher('Almofada com foto',55,1)">Pedir</button></div><div class="card"><img class="arte" src="festa-arte-tag-agradecimento.jpg" alt="Tag de agradecimento" loading="lazy" width="760" height="760"><h3>Tag de agradecimento</h3><div class="preco">R$ 2,00</div><div class="extra">cada, mínimo 20</div><button onclick="escolher('Tag de agradecimento',2,20)">Pedir</button></div><div class="card"><img class="arte" src="festa-arte-rotulo-garrafinha.jpg" alt="Rótulo para garrafinha" loading="lazy" width="760" height="760"><h3>Rótulo para garrafinha</h3><div class="preco">R$ 3,00</div><div class="extra">cada, mínimo 20</div><button onclick="escolher('Rótulo para garrafinha',3,20)">Pedir</button></div><div class="card"><img class="arte" src="festa-arte-caixinha-lembrancinha.jpg" alt="Caixinha personalizada de lembrancinha" loading="lazy" width="760" height="760"><h3>Caixinha personalizada de lembrancinha</h3><div class="preco">R$ 6,00</div><div class="extra">cada, mínimo 10</div><button onclick="escolher('Caixinha personalizada de lembrancinha',6,10)">Pedir</button></div></div>
+</section>
+<div class="aviso">Feito sob encomenda. Pagamento no <b>Pix antes</b> de mandar fazer.</div>
+<h2 id="formTitulo">Faça seu pedido</h2>
+<label>Produto escolhido</label><input id="produto" readonly value="Toque em Pedir num produto">
+<label>Quantidade</label><input id="qtd" type="number" min="1" value="1" inputmode="numeric">
+<div id="tamWrap" style="display:none"><label>Tamanho da camiseta</label>
+<select id="tamanho"><option>P</option><option selected>M</option><option>G</option><option>GG</option></select></div>
+<label>Tema, nome e data da festa</label><textarea id="detalhes" rows="3" placeholder="Exemplo: aniversário de 5 anos da Maria, tema princesa, dia 20"></textarea>
+<label>Seu nome</label><input id="nome" placeholder="Seu nome" autocomplete="name">
+<label>Seu WhatsApp</label><input id="whats" placeholder="37 9 9999-9999" inputmode="tel" autocomplete="tel">
+<div class="aviso" id="totalPedido" style="display:none"></div>
+<button class="verde" id="enviar" onclick="enviarPedido()">Enviar pedido</button>
+<div class="ok" id="ok"></div>
+<section class="pix" id="pixBox" style="display:none">
+<h2>Pagar no Pix</h2>
+<div class="valor" id="pixValor"></div>
+<canvas id="pixQr" width="300" height="300" aria-label="Quadradinho do Pix"></canvas>
+<p>Aponte a câmera do aplicativo do seu banco para o quadradinho, ou copie o código Pix aqui embaixo e cole no aplicativo do banco. O dinheiro cai direto na conta da Festa Pronta.</p>
+<label>Chave Pix (telefone)</label>
+<input id="pixChave" readonly value="37 9 9959-4853">
+<button class="verde" onclick="copiarTexto('pixChave','Chave Pix copiada!')">Copiar chave Pix</button>
+<label>Código Pix copia e cola, já com o valor</label>
+<textarea id="pixCodigo" rows="4" readonly></textarea>
+<button class="verde" onclick="copiarTexto('pixCodigo','Código Pix copiado! Cole no aplicativo do seu banco.')">Copiar código Pix</button>
+<div id="pixCopiado"></div>
+<div class="aviso"><b>Confira se aparece o nome Railso Rafael da Silva antes de pagar.</b><br>Depois de pagar, mande o comprovante no WhatsApp <b>37 9 9959-4853</b>.</div>
+<label class="ja-paguei"><input type="checkbox" id="jaPaguei"> Já paguei no Pix</label>
+</section>
+<button class="amarelo" id="btnWhats" style="display:none" onclick="avisarWhats()">Avisar no WhatsApp da Festa Pronta</button>
+</main><footer>@railsosilva_24<br>Convites e personalizados de festa</footer>
+<script>
+const TOPICO="festa-pronta-efc585c97c26751dbd280e84a63029bb", PUB={"kty": "RSA", "n": "u2q-om-js4rRa-Vq8iThLQEZlR_OUDDa_-O9asCqGsn9j53juf9PRE1uyYpY9O5iVOO3ZLg4EDXJttII2-eKxds5NGADoZrj84jiprPCBuVUbcooodKRU5iG3uhUEeMch29q3SWDHrSL8-hYpqeptH5fD2k3EP5KbriAJLmdMk60NfHQX5j_-S7-HG3Z6IxVkci56ObpJ6mFpFMpe8_N5BpRRR50_WDZ5J2CtWseGOkyFT2eqZ1YEgXLKPSSozAXWZosFiyn0gKsQhLJ0zf0s9v3ThnLyv_1yYOtj31cMc2jHrloY3EMu3-eUDl9vmvkypTtCf2D5-NhU9EdCDs1ew", "e": "AQAB", "key_ops": ["encrypt"], "ext": true, "alg": "RSA-OAEP-256"};
+let precoUnit=0, minimo=1, ultimoPedido=null;
+
+const b64=a=>btoa(String.fromCharCode(...new Uint8Array(a)));
+const unb64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+async function cifrarPedido(pedido,pubJwk){
+ const pub=await crypto.subtle.importKey('jwk',pubJwk,{name:'RSA-OAEP',hash:'SHA-256'},false,['encrypt']);
+ const aes=await crypto.subtle.generateKey({name:'AES-GCM',length:256},true,['encrypt','decrypt']);
+ const iv=crypto.getRandomValues(new Uint8Array(12));
+ const dados=await crypto.subtle.encrypt({name:'AES-GCM',iv},aes,new TextEncoder().encode(JSON.stringify(pedido)));
+ const chaveBruta=await crypto.subtle.exportKey('raw',aes);
+ const chaveCifrada=await crypto.subtle.encrypt({name:'RSA-OAEP'},pub,chaveBruta);
+ return b64(new TextEncoder().encode(JSON.stringify({v:1,k:b64(chaveCifrada),iv:b64(iv),d:b64(dados)})));
+}
+async function decifrarPedido(texto,privJwk){
+ const pacote=JSON.parse(new TextDecoder().decode(unb64(texto.trim())));
+ const priv=await crypto.subtle.importKey('jwk',privJwk,{name:'RSA-OAEP',hash:'SHA-256'},false,['decrypt']);
+ const chaveBruta=await crypto.subtle.decrypt({name:'RSA-OAEP'},priv,unb64(pacote.k));
+ const aes=await crypto.subtle.importKey('raw',chaveBruta,{name:'AES-GCM'},false,['decrypt']);
+ const dados=await crypto.subtle.decrypt({name:'AES-GCM',iv:unb64(pacote.iv)},aes,unb64(pacote.d));
+ return JSON.parse(new TextDecoder().decode(dados));
+}
+const SERVIDORES=['https://ntfy.envs.net','https://ntfy.sh'];
+
+
+// Pix (BR Code) + quadradinho gerado na própria página, sem biblioteca de fora.
+function crc16Pix(texto){
+  let crc=0xFFFF;
+  for(let i=0;i<texto.length;i++){
+    crc^=texto.charCodeAt(i)<<8;
+    for(let j=0;j<8;j++) crc=(crc&0x8000)?((crc<<1)^0x1021):(crc<<1);
+    crc&=0xFFFF;
+  }
+  return crc.toString(16).toUpperCase().padStart(4,'0');
+}
+function campoPix(id,valor){return id+String(valor.length).padStart(2,'0')+valor;}
+function codigoPix(valor){
+  const conta=campoPix('00','BR.GOV.BCB.PIX')+campoPix('01','+5537999594853');
+  let codigo=campoPix('00','01')+campoPix('26',conta)+campoPix('52','0000')
+    +campoPix('53','986')+campoPix('54',valor.toFixed(2))
+    +campoPix('58','BR')+campoPix('59','RAILSO RAFAEL DA SILVA')
+    +campoPix('60','PARA DE MINAS')+campoPix('62',campoPix('05','***'))+'6304';
+  return codigo+crc16Pix(codigo);
+}
+// Gerador de QR (modo byte, correção M, versões 1 a 10)
+const QR_M={1:[10,[[1,16]]],2:[16,[[1,28]]],3:[26,[[1,44]]],4:[18,[[2,32]]],
+ 5:[24,[[2,43]]],6:[16,[[4,27]]],7:[18,[[4,31]]],8:[22,[[2,38],[2,39]]],
+ 9:[22,[[3,36],[2,37]]],10:[26,[[4,43],[1,44]]]};
+const QR_ALIN={2:[6,18],3:[6,22],4:[6,26],5:[6,30],6:[6,34],7:[6,22,38],8:[6,24,42],9:[6,26,46],10:[6,28,50]};
+const QR_RESTO={1:0,2:7,3:7,4:7,5:7,6:7,7:0,8:0,9:0,10:0};
+const GF_EXP=new Array(512),GF_LOG=new Array(256);
+(function(){let x=1;for(let i=0;i<255;i++){GF_EXP[i]=x;GF_LOG[x]=i;x<<=1;if(x&0x100)x^=0x11D;}for(let i=255;i<512;i++)GF_EXP[i]=GF_EXP[i-255];})();
+function gfMul(a,b){return(a&&b)?GF_EXP[GF_LOG[a]+GF_LOG[b]]:0;}
+function rsDivisor(grau){
+  const r=new Array(grau).fill(0);r[grau-1]=1;
+  let raiz=1;
+  for(let i=0;i<grau;i++){
+    for(let j=0;j<r.length;j++){
+      r[j]=gfMul(r[j],raiz);
+      if(j+1<r.length)r[j]^=r[j+1];
+    }
+    raiz=gfMul(raiz,0x02);
+  }
+  return r;
+}
+function rsResto(dados,divisor){
+  const r=new Array(divisor.length).fill(0);
+  for(const b of dados){
+    const fator=b^r.shift();r.push(0);
+    divisor.forEach((coef,i)=>{r[i]^=gfMul(coef,fator);});
+  }
+  return r;
+}
+function qrDados(bytes,versao){
+  const [ecPorBloco,grupos]=QR_M[versao];
+  const totalDados=grupos.reduce((s,[n,t])=>s+n*t,0);
+  const bits=[];
+  const por=(valor,n)=>{for(let i=n-1;i>=0;i--)bits.push((valor>>>i)&1);};
+  por(0b0100,4);por(bytes.length,versao<10?8:16);
+  bytes.forEach(b=>por(b,8));
+  const capacidade=totalDados*8;
+  for(let i=0;i<4&&bits.length<capacidade;i++)bits.push(0);
+  while(bits.length%8)bits.push(0);
+  for(let pad=0xEC;bits.length<capacidade;pad^=0xEC^0x11)por(pad,8);
+  const dados=[];
+  for(let i=0;i<bits.length;i+=8){let v=0;for(let j=0;j<8;j++)v=(v<<1)|bits[i+j];dados.push(v);}
+  const divisor=rsDivisor(ecPorBloco);
+  const blocos=[];let pos=0;
+  for(const [n,tam] of grupos)for(let k=0;k<n;k++){
+    const bloco=dados.slice(pos,pos+tam);pos+=tam;
+    blocos.push({dados:bloco,ec:rsResto(bloco,divisor)});
+  }
+  const final=[];
+  const maior=Math.max(...blocos.map(b=>b.dados.length));
+  for(let i=0;i<maior;i++)for(const b of blocos)if(i<b.dados.length)final.push(b.dados[i]);
+  for(let i=0;i<ecPorBloco;i++)for(const b of blocos)final.push(b.ec[i]);
+  return final;
+}
+function qrMatriz(texto){
+  const bytes=[...new TextEncoder().encode(texto)];
+  let versao=0;
+  for(let v=1;v<=10;v++){
+    const total=QR_M[v][1].reduce((s,[n,t])=>s+n*t,0);
+    if(4+(v<10?8:16)+bytes.length*8<=total*8){versao=v;break;}
+  }
+  if(!versao)throw new Error('texto grande demais para o quadradinho');
+  const dados=qrDados(bytes,versao);
+  const tam=versao*4+17;
+  let melhor=null,melhorNota=Infinity;
+  for(let mascara=0;mascara<8;mascara++){
+    const m=qrDesenhar(dados,versao,tam,mascara);
+    const nota=qrNota(m,tam);
+    if(nota<melhorNota){melhorNota=nota;melhor=m;}
+  }
+  return melhor;
+}
+function qrDesenhar(dados,versao,tam,mascara){
+  const m=Array.from({length:tam},()=>new Array(tam).fill(null));
+  const por=(x,y,v)=>{if(x>=0&&x<tam&&y>=0&&y<tam)m[y][x]=v;};
+  // padrões dos cantos
+  for(const [cx,cy] of [[3,3],[tam-4,3],[3,tam-4]])
+    for(let dy=-4;dy<=4;dy++)for(let dx=-4;dx<=4;dx++){
+      const d=Math.max(Math.abs(dx),Math.abs(dy));
+      por(cx+dx,cy+dy,(d!==2&&d!==4)?1:0);
+    }
+  // linhas de tempo
+  for(let i=0;i<tam;i++){
+    if(m[6][i]===null)m[6][i]=i%2?0:1;
+    if(m[i][6]===null)m[i][6]=i%2?0:1;
+  }
+  // padrões de alinhamento
+  const centros=QR_ALIN[versao]||[];
+  centros.forEach((cy,iy)=>centros.forEach((cx,ix)=>{
+    if((ix===0&&iy===0)||(ix===0&&iy===centros.length-1)||(ix===centros.length-1&&iy===0))return;
+    for(let dy=-2;dy<=2;dy++)for(let dx=-2;dx<=2;dx++)
+      por(cx+dx,cy+dy,Math.max(Math.abs(dx),Math.abs(dy))!==1?1:0);
+  }));
+  // reserva do formato
+  const formatoPos=[];
+  for(let i=0;i<=5;i++)formatoPos.push([8,i]);
+  formatoPos.push([8,7],[8,8],[7,8]);
+  for(let i=9;i<15;i++)formatoPos.push([14-i,8]);
+  for(let i=0;i<8;i++)formatoPos.push([tam-1-i,8]);
+  for(let i=8;i<15;i++)formatoPos.push([8,tam-15+i]);
+  formatoPos.forEach(([x,y])=>{if(m[y][x]===null)m[y][x]=0;});
+  m[tam-8][8]=1; // módulo escuro
+  // informação da versão
+  if(versao>=7){
+    let resto=versao;
+    for(let i=0;i<12;i++)resto=(resto<<1)^((resto>>>11)*0x1F25);
+    const info=(versao<<12)|(resto&0xFFF);
+    for(let i=0;i<18;i++){
+      const bit=(info>>>i)&1;
+      m[Math.floor(i/3)][tam-11+(i%3)]=bit;
+      m[tam-11+(i%3)][Math.floor(i/3)]=bit;
+    }
+  }
+  // dados em zigue-zague
+  let bitPos=0;
+  const totalBits=dados.length*8+QR_RESTO[versao];
+  for(let direita=tam-1;direita>=1;direita-=2){
+    if(direita===6)direita=5;
+    for(let vert=0;vert<tam;vert++){
+      for(let j=0;j<2;j++){
+        const x=direita-j;
+        const sobe=((direita+1)&2)===0;
+        const y=sobe?tam-1-vert:vert;
+        if(m[y][x]!==null)continue;
+        let bit=0;
+        if(bitPos<dados.length*8)bit=(dados[bitPos>>>3]>>>(7-(bitPos&7)))&1;
+        if(bitPos<totalBits){
+          let virar=false;
+          switch(mascara){
+            case 0:virar=(x+y)%2===0;break;
+            case 1:virar=y%2===0;break;
+            case 2:virar=x%3===0;break;
+            case 3:virar=(x+y)%3===0;break;
+            case 4:virar=(Math.floor(y/2)+Math.floor(x/3))%2===0;break;
+            case 5:virar=((x*y)%2+(x*y)%3)===0;break;
+            case 6:virar=(((x*y)%2+(x*y)%3)%2)===0;break;
+            case 7:virar=(((x+y)%2+(x*y)%3)%2)===0;break;
+          }
+          if(virar)bit^=1;
+        }
+        m[y][x]=bit;bitPos++;
+      }
+    }
+  }
+  // formato final (nível M = 00)
+  const dadosFormato=(0<<3)|mascara;
+  let restoF=dadosFormato;
+  for(let i=0;i<10;i++)restoF=(restoF<<1)^((restoF>>>9)*0x537);
+  const formato=((dadosFormato<<10)|(restoF&0x3FF))^0x5412;
+  const bitF=i=>(formato>>>i)&1;
+  for(let i=0;i<=5;i++)m[i][8]=bitF(i);
+  m[7][8]=bitF(6);m[8][8]=bitF(7);m[8][7]=bitF(8);
+  for(let i=9;i<15;i++)m[8][14-i]=bitF(i);
+  for(let i=0;i<8;i++)m[8][tam-1-i]=bitF(i);
+  for(let i=8;i<15;i++)m[tam-15+i][8]=bitF(i);
+  m[tam-8][8]=1;
+  return m;
+}
+function qrNota(m,tam){
+  let nota=0;
+  const linhaNota=linha=>{
+    let n=0,cor=linha[0],qtd=1;
+    for(let i=1;i<linha.length;i++){
+      if(linha[i]===cor)qtd++;
+      else{if(qtd>=5)n+=qtd-2;cor=linha[i];qtd=1;}
+    }
+    if(qtd>=5)n+=qtd-2;
+    return n;
+  };
+  for(let y=0;y<tam;y++){
+    nota+=linhaNota(m[y]);
+    nota+=linhaNota(m.map(l=>l[y]));
+  }
+  for(let y=0;y<tam-1;y++)for(let x=0;x<tam-1;x++)
+    if(m[y][x]===m[y][x+1]&&m[y][x]===m[y+1][x]&&m[y][x]===m[y+1][x+1])nota+=3;
+  const padraoA=[1,0,1,1,1,0,1,0,0,0,0],padraoB=[0,0,0,0,1,0,1,1,1,0,1];
+  const confere=(linha,i,padrao)=>padrao.every((v,k)=>linha[i+k]===v);
+  for(let y=0;y<tam;y++)for(let i=0;i+11<=tam;i++){
+    if(confere(m[y],i,padraoA)||confere(m[y],i,padraoB))nota+=40;
+    const coluna=m.map(l=>l[y]);
+    if(confere(coluna,i,padraoA)||confere(coluna,i,padraoB))nota+=40;
+  }
+  let escuros=0;
+  m.forEach(l=>l.forEach(v=>{if(v)escuros++;}));
+  const pct=escuros*100/(tam*tam);
+  nota+=Math.floor(Math.abs(pct-50)/5)*10;
+  return nota;
+}
+function desenharQrPix(canvas,texto){
+  const m=qrMatriz(texto),tam=m.length,margem=4;
+  const escala=Math.max(4,Math.floor(320/(tam+margem*2)));
+  canvas.width=canvas.height=(tam+margem*2)*escala;
+  const ctx=canvas.getContext('2d');
+  ctx.fillStyle='#ffffff';ctx.fillRect(0,0,canvas.width,canvas.height);
+  ctx.fillStyle='#000000';
+  for(let y=0;y<tam;y++)for(let x=0;x<tam;x++)
+    if(m[y][x])ctx.fillRect((x+margem)*escala,(y+margem)*escala,escala,escala);
+  return m;
+}
+
+function totalAtual(){const q=Math.max(minimo,parseInt(document.getElementById('qtd').value)||minimo);return q*precoUnit}
+function mostrarTotal(){const t=document.getElementById('totalPedido');
+ if(!precoUnit){t.style.display='none';return}
+ t.style.display='block';t.innerHTML='Total do pedido: <b>R$ '+totalAtual()+',00</b>';atualizarPix();}
+function atualizarPix(){if(!precoUnit)return;
+ const valor=totalAtual(),codigo=codigoPix(valor);
+ document.getElementById('pixBox').style.display='block';
+ document.getElementById('pixValor').textContent='R$ '+valor+',00';
+ document.getElementById('pixCodigo').value=codigo;
+ desenharQrPix(document.getElementById('pixQr'),codigo);}
+async function copiarTexto(id,msg){const campo=document.getElementById(id);
+ const aviso=document.getElementById('pixCopiado');
+ try{await navigator.clipboard.writeText(campo.value);aviso.textContent=msg;}
+ catch(e){campo.focus();campo.select();
+  aviso.textContent=document.execCommand('copy')?msg:'Toque no texto, segure e toque em Copiar.';}}
+document.getElementById('qtd').addEventListener('input',mostrarTotal);
+function escolher(nome,p,min){precoUnit=p;minimo=min||1;
+ document.getElementById('produto').value=nome+' - R$ '+p+',00';
+ const q=document.getElementById('qtd');q.min=minimo;if((parseInt(q.value)||0)<minimo)q.value=minimo;
+ document.getElementById('tamWrap').style.display=nome.indexOf('Camiseta')===0?'block':'none';
+ mostrarTotal();document.getElementById('formTitulo').scrollIntoView({behavior:'smooth'});}
+async function enviarPedido(){
+ const nome=document.getElementById('nome').value.trim(), whats=document.getElementById('whats').value.trim();
+ const prod=document.getElementById('produto').value;
+ if(!precoUnit){alert('Toque em Pedir num produto primeiro.');return}
+ if(nome.length<2){alert('Escreva seu nome.');return}
+ if(whats.replace(/\D/g,'').length<10){alert('Escreva seu WhatsApp com DDD.');return}
+ const qtd=Math.max(minimo,parseInt(document.getElementById('qtd').value)||minimo);
+ const pedido={id:Date.now().toString(36)+Math.random().toString(36).slice(2,8),nome,whats,
+  produto:prod.split(' - ')[0],preco:qtd*precoUnit,precoUnit,qtd,
+  tamanho:document.getElementById('tamWrap').style.display==='none'?'':document.getElementById('tamanho').value,
+  detalhes:document.getElementById('detalhes').value.trim(),
+  quando:new Date().toISOString(),origem:'pagina-festa-pronta'};
+ const btn=document.getElementById('enviar');btn.disabled=true;btn.textContent='Enviando...';
+ try{
+  const corpo=await cifrarPedido(pedido,PUB); let enviado=false;
+  for(const s of SERVIDORES){try{const r=await fetch(s+'/'+TOPICO,{method:'POST',headers:{'Title':'Pedido novo na Festa Pronta','Tags':'tada'},body:corpo});
+   if(r.ok){enviado=true;break}}catch(e){}}
+  if(!enviado)throw new Error('sem envio');
+  ultimoPedido=pedido;
+  const ok=document.getElementById('ok');ok.style.display='block';
+  ok.innerHTML='<b>Pedido enviado!</b><br>'+pedido.produto+' - R$ '+pedido.preco+',00<br>Agora pague no Pix aqui embaixo e mande o comprovante no WhatsApp.';
+  atualizarPix();
+  document.getElementById('btnWhats').style.display='block';btn.textContent='Pedido enviado';
+ }catch(e){btn.disabled=false;btn.textContent='Enviar pedido';
+  alert('Não consegui enviar agora. Toque no botão amarelo para avisar no WhatsApp.');ultimoPedido=pedido;
+  document.getElementById('btnWhats').style.display='block';}
+}
+function avisarWhats(){if(!ultimoPedido)return;
+ const p=ultimoPedido;let t='Olá! Fiz um pedido na Festa Pronta: '+p.qtd+' x '+p.produto+(p.tamanho?' tamanho '+p.tamanho:'')+' - R$ '+p.preco+',00. Meu nome é '+p.nome+'.'+(p.detalhes?' Tema/nome/data: '+p.detalhes:'');
+ if(document.getElementById('jaPaguei').checked)t+=' Já paguei no Pix e vou mandar o comprovante.';
+ location.href='https://wa.me/5537999594853?text='+encodeURIComponent(t);}
+</script><script>
+function alternarOutros(origem){
+  const secao=document.getElementById('outrosItens');
+  const abrir=secao.classList.contains('oculto');
+  secao.classList.toggle('oculto',!abrir);
+  ['btnOutrosTopo','btnOutrosBaixo'].forEach(id=>{
+    const b=document.getElementById(id);
+    b.textContent=abrir?'Fechar outros itens':'Outros itens';
+    b.setAttribute('aria-expanded',abrir?'true':'false');
+  });
+  if(abrir&&origem==='topo')secao.scrollIntoView({behavior:'smooth'});
+}
+let conviteInstalar=null;
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();conviteInstalar=e;});
+document.getElementById('btnInstalar').addEventListener('click',async()=>{
+  if(window.matchMedia('(display-mode: standalone)').matches){
+    document.getElementById('comoInstalar').style.display='block';
+    document.getElementById('comoInstalar').innerHTML='A Festa Pronta já está instalada neste celular. É só abrir pelo desenho dela na tela inicial.';return;}
+  if(conviteInstalar){conviteInstalar.prompt();await conviteInstalar.userChoice;conviteInstalar=null;}
+  else{document.getElementById('comoInstalar').style.display='block';document.getElementById('comoInstalar').scrollIntoView({behavior:'smooth',block:'center'});}
+});
+if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('festa-sw.js').catch(()=>{}));}
+</script></body></html>
